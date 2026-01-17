@@ -1,0 +1,11 @@
+import array as arr
+a=arr.array("i",[12,39,2,32,21,21])
+print("Value1:",a)
+a.append(22)
+print("Value2:",a)
+count=a.count(21)
+print("Value3",count)
+a.reverse()
+print("Value 4:",a)
+a.remove(12)
+print("Value5 ",a)
